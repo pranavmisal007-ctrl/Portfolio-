@@ -1,0 +1,166 @@
+@import url('https://fonts.cdnfonts.com/css/google-sans');
+
+body {
+    font-family: 'Google Sans', sans-serif;
+}
+
+/* ================= WELCOME ================= */
+
+#welcome {
+    background-color: #150734;
+    padding-top: 150px;
+    padding-bottom: 80px;
+}
+
+#welcome h1,
+#welcome h2,
+#welcome p {
+    color: #fff;
+}
+
+#welcome span {
+    color: orange;
+}
+
+/* ================= PROJECTS ================= */
+
+#project {
+    padding: 70px 0;
+}
+
+#project h2 {
+    text-align: center;
+    color: #150734;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+#project .card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2),
+                0 6px 20px rgba(0,0,0,0.19);
+}
+
+#project .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ================= SKILLS ================= */
+
+#skills {
+    padding: 70px 0;
+    text-align: center;
+}
+
+#skills h2 {
+    color: #150734;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+#skills h2::after {
+    content: '';
+    width: 120px;
+    height: 3px;
+    background: orange;
+    display: block;
+    margin: 10px auto 0;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.tech-stack span {
+    padding: 10px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #fff;
+}
+
+.skill-desc {
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill-desc p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.skill-desc h4 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #150734;
+}
+
+/* ================= CONTACT ================= */
+
+#contact {
+    padding: 70px 0;
+    background-color: #150734;
+    text-align: center;
+}
+
+#contact h1 {
+    color: orange;
+}
+
+#contact h4 {
+    color: #fff;
+}
+
+.contact-links {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.contact-links a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-links a:hover {
+    color: orange;
+}
+
+
+
+/* for dark mode  */
+body {
+    background: #fff;
+    color: #000;
+}
+
+.dark {
+    background: #0f0f1a;
+    color: #fff;
+}
+
+.dark #welcome,
+.dark #contact {
+    background: #150734;
+}
+
+.dark #project h2,
+.dark #skills h2,
+.dark .skill-desc h4 {
+    color: #fff;
+}
+
+.dark .skill-desc p {
+    color: #ccc;
+}
